@@ -7,14 +7,14 @@ permalink:        pretty
 
 # Setup
 title:            FJH
-tagline:          'My Portfolio'
-description:      'A brazen two-column <a href="http://jekyllrb.com" target="_blank">Jekyll</a> theme that pairs a prominent sidebar with uncomplicated content. Made by <a href="https://twitter.com/mdo" target="_blank">@mdo</a>.'
+tagline:          'Florence Jane Hassett'
+description:      'GIS Analyst, Urban Anthropoligst, Designer and Thinker'
 url:              "http://vjdfgcf8n-alt.github.io"
 baseurl:          "/fjhportfolio/"
 
 author:
   name:           'Florence Hassett'
-  url:            https://twitter.com/mdo
+  url:            https://www.linkedin.com/in/florencehassett/
 
 paginate:         5
 
