@@ -248,3 +248,20 @@ a.sidebar-nav-item:focus {
 .theme-base-0f .related-posts li a:hover {
   color: #8f5536;
 }
+
+/* Main body text */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: Futura, Helvetica, Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar,
+.sidebar a,
+.sidebar-about h1 {
+    font-family: Futura, Helvetica, Arial, sans-serif;
+}
